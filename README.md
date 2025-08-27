@@ -1,50 +1,52 @@
-# Welcome to your Expo app 👋
+# Ora App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Ora is a mobile application built with [React Native](https://reactnative.dev/) and [Expo](https://expo.dev).  
+It is currently in development and serves as a playground for exploring modern app design, performance, and cross-platform capabilities.
 
-## Get started
+---
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- ⚡ Built with Expo and React Native  
+- 📱 Runs seamlessly on iOS, Android, and Web (via Expo)  
+- 🎨 Modern UI powered by file-based routing and React Native components  
+- 🔧 Ready for rapid prototyping and production builds  
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## Tech Stack
 
-In the output, you'll find options to open the app in a
+- [Expo](https://expo.dev/) – universal React runtime  
+- [React Native](https://reactnative.dev/) – cross-platform app development  
+- [TypeScript](https://www.typescriptlang.org/) – type safety  
+- [Expo Router](https://docs.expo.dev/router/introduction/) – file-based navigation  
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Getting Started
 
-## Get a fresh project
-
-When you're ready, run:
-
+### 1. Install dependencies
 ```bash
-npm run reset-project
+npm install
 ```
+### 2. Start the app
+```
+npx expo start
+```
+### 3. Run on device
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Install Expo Go
+ from the App Store / Google Play.
 
-## Learn more
+Scan the QR code printed in your terminal.
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. Run on simulators
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+iOS simulator setup
 
-## Join the community
+Android emulator setup
+License
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## This project is licensed under the terms of the MIT License.
+See the LICENSE
+ file for details.
